@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dqvdpgkrqgk0u"]
+
+[ext_resource type="Script" uid="uid://b7xwx1ppraixo" path="res://icon.gd" id="1_tr34o"]
+
+[node name="Square" type="Node2D" unique_id=1370745101]
+script = ExtResource("1_tr34o")

@@ -1,0 +1,1113 @@
+[gd_scene format=3 uid="uid://ccwuhs4hldqs"]
+
+[ext_resource type="PackedScene" uid="uid://dqvdpgkrqgk0u" path="res://icon.tscn" id="1_wtcfe"]
+
+[node name="Puzzle" type="Node2D" unique_id=273872402]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=646641290]
+offset_right = 1900.0
+offset_bottom = 1600.0
+
+[node name="Square" parent="." unique_id=1370745101 instance=ExtResource("1_wtcfe")]
+position = Vector2(50, 1050)
+metadata/_scene_painted = true
+
+[node name="Square2" parent="." unique_id=1295041056 instance=ExtResource("1_wtcfe")]
+position = Vector2(100, 1050)
+metadata/_scene_painted = true
+
+[node name="Square3" parent="." unique_id=29789687 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1050)
+metadata/_scene_painted = true
+
+[node name="Square4" parent="." unique_id=1214830072 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1000)
+metadata/_scene_painted = true
+
+[node name="Square5" parent="." unique_id=449175259 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 950)
+metadata/_scene_painted = true
+
+[node name="Square6" parent="." unique_id=690954161 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 900)
+metadata/_scene_painted = true
+
+[node name="Square7" parent="." unique_id=615305153 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 850)
+metadata/_scene_painted = true
+
+[node name="Square8" parent="." unique_id=314469921 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1100)
+metadata/_scene_painted = true
+
+[node name="Square9" parent="." unique_id=1143622481 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1150)
+metadata/_scene_painted = true
+
+[node name="Square10" parent="." unique_id=1333962314 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1200)
+metadata/_scene_painted = true
+
+[node name="Square11" parent="." unique_id=1074866435 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1250)
+metadata/_scene_painted = true
+
+[node name="Square12" parent="." unique_id=2066534233 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1300)
+metadata/_scene_painted = true
+
+[node name="Square13" parent="." unique_id=534492041 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1350)
+metadata/_scene_painted = true
+
+[node name="Square14" parent="." unique_id=41491077 instance=ExtResource("1_wtcfe")]
+position = Vector2(150, 1400)
+metadata/_scene_painted = true
+
+[node name="Square15" parent="." unique_id=186944533 instance=ExtResource("1_wtcfe")]
+position = Vector2(100, 950)
+metadata/_scene_painted = true
+
+[node name="Square16" parent="." unique_id=1266671183 instance=ExtResource("1_wtcfe")]
+position = Vector2(200, 950)
+metadata/_scene_painted = true
+
+[node name="Square17" parent="." unique_id=1830438878 instance=ExtResource("1_wtcfe")]
+position = Vector2(250, 950)
+metadata/_scene_painted = true
+
+[node name="Square18" parent="." unique_id=14088658 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 950)
+metadata/_scene_painted = true
+
+[node name="Square19" parent="." unique_id=373660046 instance=ExtResource("1_wtcfe")]
+position = Vector2(350, 950)
+metadata/_scene_painted = true
+
+[node name="Square20" parent="." unique_id=1785370642 instance=ExtResource("1_wtcfe")]
+position = Vector2(400, 950)
+metadata/_scene_painted = true
+
+[node name="Square21" parent="." unique_id=266692492 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 950)
+metadata/_scene_painted = true
+
+[node name="Square22" parent="." unique_id=1499642398 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 950)
+metadata/_scene_painted = true
+
+[node name="Square23" parent="." unique_id=556348736 instance=ExtResource("1_wtcfe")]
+position = Vector2(550, 950)
+metadata/_scene_painted = true
+
+[node name="Square24" parent="." unique_id=2075456251 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 950)
+metadata/_scene_painted = true
+
+[node name="Square25" parent="." unique_id=1242803578 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 950)
+metadata/_scene_painted = true
+
+[node name="Square26" parent="." unique_id=2145345008 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 950)
+metadata/_scene_painted = true
+
+[node name="Square27" parent="." unique_id=997950194 instance=ExtResource("1_wtcfe")]
+position = Vector2(100, 1300)
+metadata/_scene_painted = true
+
+[node name="Square28" parent="." unique_id=497789581 instance=ExtResource("1_wtcfe")]
+position = Vector2(200, 1300)
+metadata/_scene_painted = true
+
+[node name="Square29" parent="." unique_id=1604521551 instance=ExtResource("1_wtcfe")]
+position = Vector2(250, 1300)
+metadata/_scene_painted = true
+
+[node name="Square30" parent="." unique_id=1178171255 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 1300)
+metadata/_scene_painted = true
+
+[node name="Square31" parent="." unique_id=478791756 instance=ExtResource("1_wtcfe")]
+position = Vector2(350, 1300)
+metadata/_scene_painted = true
+
+[node name="Square32" parent="." unique_id=675767043 instance=ExtResource("1_wtcfe")]
+position = Vector2(400, 1300)
+metadata/_scene_painted = true
+
+[node name="Square33" parent="." unique_id=1884011667 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 1300)
+metadata/_scene_painted = true
+
+[node name="Square34" parent="." unique_id=997711482 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1300)
+metadata/_scene_painted = true
+
+[node name="Square35" parent="." unique_id=237664015 instance=ExtResource("1_wtcfe")]
+position = Vector2(550, 1300)
+metadata/_scene_painted = true
+
+[node name="Square36" parent="." unique_id=1580132145 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 1300)
+metadata/_scene_painted = true
+
+[node name="Square37" parent="." unique_id=1925988205 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 1300)
+metadata/_scene_painted = true
+
+[node name="Square38" parent="." unique_id=153909895 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 1300)
+metadata/_scene_painted = true
+
+[node name="Square39" parent="." unique_id=1096116676 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 1300)
+metadata/_scene_painted = true
+
+[node name="Square40" parent="." unique_id=128028499 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 1300)
+metadata/_scene_painted = true
+
+[node name="Square41" parent="." unique_id=775298730 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1000)
+metadata/_scene_painted = true
+
+[node name="Square42" parent="." unique_id=253970621 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1050)
+metadata/_scene_painted = true
+
+[node name="Square43" parent="." unique_id=615402479 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1100)
+metadata/_scene_painted = true
+
+[node name="Square44" parent="." unique_id=316417391 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1150)
+metadata/_scene_painted = true
+
+[node name="Square45" parent="." unique_id=1876960912 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1200)
+metadata/_scene_painted = true
+
+[node name="Square46" parent="." unique_id=734300163 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1250)
+metadata/_scene_painted = true
+
+[node name="Square47" parent="." unique_id=1330856132 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1350)
+metadata/_scene_painted = true
+
+[node name="Square48" parent="." unique_id=1054076069 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1400)
+metadata/_scene_painted = true
+
+[node name="Square49" parent="." unique_id=469120674 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1450)
+metadata/_scene_painted = true
+
+[node name="Square50" parent="." unique_id=1397810550 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 1500)
+metadata/_scene_painted = true
+
+[node name="Square51" parent="." unique_id=1252308165 instance=ExtResource("1_wtcfe")]
+position = Vector2(550, 1150)
+metadata/_scene_painted = true
+
+[node name="Square52" parent="." unique_id=914440169 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 1150)
+metadata/_scene_painted = true
+
+[node name="Square53" parent="." unique_id=1529054114 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 1150)
+metadata/_scene_painted = true
+
+[node name="Square54" parent="." unique_id=1431208062 instance=ExtResource("1_wtcfe")]
+position = Vector2(400, 1150)
+metadata/_scene_painted = true
+
+[node name="Square55" parent="." unique_id=766661990 instance=ExtResource("1_wtcfe")]
+position = Vector2(350, 1150)
+metadata/_scene_painted = true
+
+[node name="Square56" parent="." unique_id=1581200417 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 1150)
+metadata/_scene_painted = true
+
+[node name="Square57" parent="." unique_id=788014555 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 1100)
+metadata/_scene_painted = true
+
+[node name="Square58" parent="." unique_id=2136053458 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 1050)
+metadata/_scene_painted = true
+
+[node name="Square59" parent="." unique_id=1792291373 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 1000)
+metadata/_scene_painted = true
+
+[node name="Square60" parent="." unique_id=1434118040 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 900)
+metadata/_scene_painted = true
+
+[node name="Square61" parent="." unique_id=1647027081 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 850)
+metadata/_scene_painted = true
+
+[node name="Square62" parent="." unique_id=1608285538 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 800)
+metadata/_scene_painted = true
+
+[node name="Square63" parent="." unique_id=218285493 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 750)
+metadata/_scene_painted = true
+
+[node name="Square64" parent="." unique_id=803897612 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 900)
+metadata/_scene_painted = true
+
+[node name="Square65" parent="." unique_id=1264037919 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 900)
+metadata/_scene_painted = true
+
+[node name="Square66" parent="." unique_id=864830035 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 900)
+metadata/_scene_painted = true
+
+[node name="Square67" parent="." unique_id=1343606968 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 900)
+metadata/_scene_painted = true
+
+[node name="Square68" parent="." unique_id=529135811 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 900)
+metadata/_scene_painted = true
+
+[node name="Square69" parent="." unique_id=14183337 instance=ExtResource("1_wtcfe")]
+position = Vector2(900, 900)
+metadata/_scene_painted = true
+
+[node name="Square70" parent="." unique_id=922543473 instance=ExtResource("1_wtcfe")]
+position = Vector2(950, 900)
+metadata/_scene_painted = true
+
+[node name="Square71" parent="." unique_id=112926542 instance=ExtResource("1_wtcfe")]
+position = Vector2(1000, 900)
+metadata/_scene_painted = true
+
+[node name="Square72" parent="." unique_id=348743223 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 900)
+metadata/_scene_painted = true
+
+[node name="Square73" parent="." unique_id=433527699 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 1000)
+metadata/_scene_painted = true
+
+[node name="Square74" parent="." unique_id=123561430 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 1000)
+metadata/_scene_painted = true
+
+[node name="Square75" parent="." unique_id=51747934 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 950)
+metadata/_scene_painted = true
+
+[node name="Square76" parent="." unique_id=265211380 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 950)
+metadata/_scene_painted = true
+
+[node name="Square77" parent="." unique_id=323608651 instance=ExtResource("1_wtcfe")]
+position = Vector2(900, 950)
+metadata/_scene_painted = true
+
+[node name="Square78" parent="." unique_id=665130603 instance=ExtResource("1_wtcfe")]
+position = Vector2(950, 950)
+metadata/_scene_painted = true
+
+[node name="Square79" parent="." unique_id=344082351 instance=ExtResource("1_wtcfe")]
+position = Vector2(1000, 950)
+metadata/_scene_painted = true
+
+[node name="Square80" parent="." unique_id=657125353 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 950)
+metadata/_scene_painted = true
+
+[node name="Square81" parent="." unique_id=942600176 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 950)
+metadata/_scene_painted = true
+
+[node name="Square82" parent="." unique_id=1497565644 instance=ExtResource("1_wtcfe")]
+position = Vector2(1150, 950)
+metadata/_scene_painted = true
+
+[node name="Square83" parent="." unique_id=1736523458 instance=ExtResource("1_wtcfe")]
+position = Vector2(1200, 950)
+metadata/_scene_painted = true
+
+[node name="Square84" parent="." unique_id=1710005572 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 950)
+metadata/_scene_painted = true
+
+[node name="Square85" parent="." unique_id=514225920 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 950)
+metadata/_scene_painted = true
+
+[node name="Square86" parent="." unique_id=104524973 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 950)
+metadata/_scene_painted = true
+
+[node name="Square87" parent="." unique_id=783883464 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 950)
+metadata/_scene_painted = true
+
+[node name="Square88" parent="." unique_id=71526135 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 950)
+metadata/_scene_painted = true
+
+[node name="Square89" parent="." unique_id=729589740 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 950)
+metadata/_scene_painted = true
+
+[node name="Square90" parent="." unique_id=882800056 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 950)
+metadata/_scene_painted = true
+
+[node name="Square91" parent="." unique_id=845442579 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 1000)
+metadata/_scene_painted = true
+
+[node name="Square92" parent="." unique_id=820243488 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 1050)
+metadata/_scene_painted = true
+
+[node name="Square93" parent="." unique_id=257022023 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 1100)
+metadata/_scene_painted = true
+
+[node name="Square94" parent="." unique_id=1799894908 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 1150)
+metadata/_scene_painted = true
+
+[node name="Square95" parent="." unique_id=382292874 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 1200)
+metadata/_scene_painted = true
+
+[node name="Square96" parent="." unique_id=328526795 instance=ExtResource("1_wtcfe")]
+position = Vector2(1600, 1200)
+metadata/_scene_painted = true
+
+[node name="Square97" parent="." unique_id=1226680974 instance=ExtResource("1_wtcfe")]
+position = Vector2(1650, 1200)
+metadata/_scene_painted = true
+
+[node name="Square98" parent="." unique_id=161837525 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 1100)
+metadata/_scene_painted = true
+
+[node name="Square99" parent="." unique_id=67371603 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 1100)
+metadata/_scene_painted = true
+
+[node name="Square100" parent="." unique_id=842163422 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 1100)
+metadata/_scene_painted = true
+
+[node name="Square101" parent="." unique_id=1066857319 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 1100)
+metadata/_scene_painted = true
+
+[node name="Square102" parent="." unique_id=152280789 instance=ExtResource("1_wtcfe")]
+position = Vector2(1600, 1100)
+metadata/_scene_painted = true
+
+[node name="Square103" parent="." unique_id=152382556 instance=ExtResource("1_wtcfe")]
+position = Vector2(1650, 1100)
+metadata/_scene_painted = true
+
+[node name="Square104" parent="." unique_id=1843095606 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 1100)
+metadata/_scene_painted = true
+
+[node name="Square105" parent="." unique_id=1170877822 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 1100)
+metadata/_scene_painted = true
+
+[node name="Square106" parent="." unique_id=413591426 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 1050)
+metadata/_scene_painted = true
+
+[node name="Square107" parent="." unique_id=1627257839 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 1000)
+metadata/_scene_painted = true
+
+[node name="Square108" parent="." unique_id=226007318 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1100)
+metadata/_scene_painted = true
+
+[node name="Square109" parent="." unique_id=310107119 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1150)
+metadata/_scene_painted = true
+
+[node name="Square110" parent="." unique_id=1144011608 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1200)
+metadata/_scene_painted = true
+
+[node name="Square111" parent="." unique_id=375984394 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1050)
+metadata/_scene_painted = true
+
+[node name="Square112" parent="." unique_id=1206453273 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1000)
+metadata/_scene_painted = true
+
+[node name="Square113" parent="." unique_id=416344221 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 900)
+metadata/_scene_painted = true
+
+[node name="Square114" parent="." unique_id=1695045561 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 850)
+metadata/_scene_painted = true
+
+[node name="Square115" parent="." unique_id=798148122 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 800)
+metadata/_scene_painted = true
+
+[node name="Square116" parent="." unique_id=2073623484 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 750)
+metadata/_scene_painted = true
+
+[node name="Square117" parent="." unique_id=868142162 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 700)
+metadata/_scene_painted = true
+
+[node name="Square118" parent="." unique_id=847077447 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 650)
+metadata/_scene_painted = true
+
+[node name="Square119" parent="." unique_id=1872636745 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 600)
+metadata/_scene_painted = true
+
+[node name="Square120" parent="." unique_id=1705523986 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1000)
+metadata/_scene_painted = true
+
+[node name="Square121" parent="." unique_id=1255312498 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1050)
+metadata/_scene_painted = true
+
+[node name="Square122" parent="." unique_id=986778546 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1100)
+metadata/_scene_painted = true
+
+[node name="Square123" parent="." unique_id=1479255430 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1150)
+metadata/_scene_painted = true
+
+[node name="Square124" parent="." unique_id=2125084121 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1200)
+metadata/_scene_painted = true
+
+[node name="Square125" parent="." unique_id=874177782 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1250)
+metadata/_scene_painted = true
+
+[node name="Square126" parent="." unique_id=880971866 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1300)
+metadata/_scene_painted = true
+
+[node name="Square127" parent="." unique_id=464411985 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1350)
+metadata/_scene_painted = true
+
+[node name="Square128" parent="." unique_id=1263546643 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1400)
+metadata/_scene_painted = true
+
+[node name="Square129" parent="." unique_id=982993892 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1450)
+metadata/_scene_painted = true
+
+[node name="Square130" parent="." unique_id=1532217437 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 1500)
+metadata/_scene_painted = true
+
+[node name="Square131" parent="." unique_id=272206765 instance=ExtResource("1_wtcfe")]
+position = Vector2(1200, 1500)
+metadata/_scene_painted = true
+
+[node name="Square132" parent="." unique_id=1761685601 instance=ExtResource("1_wtcfe")]
+position = Vector2(1150, 1500)
+metadata/_scene_painted = true
+
+[node name="Square133" parent="." unique_id=1514272492 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 1500)
+metadata/_scene_painted = true
+
+[node name="Square134" parent="." unique_id=2023773329 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1500)
+metadata/_scene_painted = true
+
+[node name="Square135" parent="." unique_id=1256280570 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 1500)
+metadata/_scene_painted = true
+
+[node name="Square136" parent="." unique_id=2040746035 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 1500)
+metadata/_scene_painted = true
+
+[node name="Square137" parent="." unique_id=1573838588 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 1350)
+metadata/_scene_painted = true
+
+[node name="Square138" parent="." unique_id=8908080 instance=ExtResource("1_wtcfe")]
+position = Vector2(1200, 1350)
+metadata/_scene_painted = true
+
+[node name="Square139" parent="." unique_id=140043108 instance=ExtResource("1_wtcfe")]
+position = Vector2(1150, 1350)
+metadata/_scene_painted = true
+
+[node name="Square140" parent="." unique_id=1979941563 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 1350)
+metadata/_scene_painted = true
+
+[node name="Square141" parent="." unique_id=396373448 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 1350)
+metadata/_scene_painted = true
+
+[node name="Square142" parent="." unique_id=216848554 instance=ExtResource("1_wtcfe")]
+position = Vector2(1000, 1350)
+metadata/_scene_painted = true
+
+[node name="Square143" parent="." unique_id=1806867675 instance=ExtResource("1_wtcfe")]
+position = Vector2(950, 1350)
+metadata/_scene_painted = true
+
+[node name="Square144" parent="." unique_id=600049362 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 700)
+metadata/_scene_painted = true
+
+[node name="Square145" parent="." unique_id=739384139 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 700)
+metadata/_scene_painted = true
+
+[node name="Square146" parent="." unique_id=1384278208 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 700)
+metadata/_scene_painted = true
+
+[node name="Square147" parent="." unique_id=1123668388 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 700)
+metadata/_scene_painted = true
+
+[node name="Square148" parent="." unique_id=1450461407 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 700)
+metadata/_scene_painted = true
+
+[node name="Square149" parent="." unique_id=2041400636 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 700)
+metadata/_scene_painted = true
+
+[node name="Square150" parent="." unique_id=1687790884 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 750)
+metadata/_scene_painted = true
+
+[node name="Square151" parent="." unique_id=625976984 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 750)
+metadata/_scene_painted = true
+
+[node name="Square152" parent="." unique_id=1796453988 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 750)
+metadata/_scene_painted = true
+
+[node name="Square153" parent="." unique_id=307726078 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 750)
+metadata/_scene_painted = true
+
+[node name="Square154" parent="." unique_id=655831651 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 750)
+metadata/_scene_painted = true
+
+[node name="Square155" parent="." unique_id=110505825 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 600)
+metadata/_scene_painted = true
+
+[node name="Square156" parent="." unique_id=1994739657 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 600)
+metadata/_scene_painted = true
+
+[node name="Square157" parent="." unique_id=960941207 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 600)
+metadata/_scene_painted = true
+
+[node name="Square158" parent="." unique_id=1892449477 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 600)
+metadata/_scene_painted = true
+
+[node name="Square159" parent="." unique_id=426792991 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 600)
+metadata/_scene_painted = true
+
+[node name="Square160" parent="." unique_id=1278465158 instance=ExtResource("1_wtcfe")]
+position = Vector2(1600, 600)
+metadata/_scene_painted = true
+
+[node name="Square161" parent="." unique_id=334196014 instance=ExtResource("1_wtcfe")]
+position = Vector2(1650, 600)
+metadata/_scene_painted = true
+
+[node name="Square162" parent="." unique_id=80235918 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 600)
+metadata/_scene_painted = true
+
+[node name="Square163" parent="." unique_id=1399644000 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 600)
+metadata/_scene_painted = true
+
+[node name="Square164" parent="." unique_id=426619528 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 650)
+metadata/_scene_painted = true
+
+[node name="Square165" parent="." unique_id=814663981 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 550)
+metadata/_scene_painted = true
+
+[node name="Square166" parent="." unique_id=512985031 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 500)
+metadata/_scene_painted = true
+
+[node name="Square167" parent="." unique_id=1727962767 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 450)
+metadata/_scene_painted = true
+
+[node name="Square168" parent="." unique_id=1078155933 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 400)
+metadata/_scene_painted = true
+
+[node name="Square169" parent="." unique_id=305966277 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 550)
+metadata/_scene_painted = true
+
+[node name="Square170" parent="." unique_id=2006530254 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 500)
+metadata/_scene_painted = true
+
+[node name="Square171" parent="." unique_id=454253779 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 450)
+metadata/_scene_painted = true
+
+[node name="Square172" parent="." unique_id=651805938 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 400)
+metadata/_scene_painted = true
+
+[node name="Square173" parent="." unique_id=423987433 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 350)
+metadata/_scene_painted = true
+
+[node name="Square174" parent="." unique_id=64105024 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 300)
+metadata/_scene_painted = true
+
+[node name="Square175" parent="." unique_id=1414217514 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 250)
+metadata/_scene_painted = true
+
+[node name="Square176" parent="." unique_id=90467029 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 200)
+metadata/_scene_painted = true
+
+[node name="Square177" parent="." unique_id=766164517 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 150)
+metadata/_scene_painted = true
+
+[node name="Square178" parent="." unique_id=239024364 instance=ExtResource("1_wtcfe")]
+position = Vector2(1750, 100)
+metadata/_scene_painted = true
+
+[node name="Square179" parent="." unique_id=536558654 instance=ExtResource("1_wtcfe")]
+position = Vector2(1800, 150)
+metadata/_scene_painted = true
+
+[node name="Square180" parent="." unique_id=2098459673 instance=ExtResource("1_wtcfe")]
+position = Vector2(1700, 150)
+metadata/_scene_painted = true
+
+[node name="Square181" parent="." unique_id=1160359346 instance=ExtResource("1_wtcfe")]
+position = Vector2(1650, 150)
+metadata/_scene_painted = true
+
+[node name="Square182" parent="." unique_id=1898292426 instance=ExtResource("1_wtcfe")]
+position = Vector2(1600, 150)
+metadata/_scene_painted = true
+
+[node name="Square183" parent="." unique_id=1310687565 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 150)
+metadata/_scene_painted = true
+
+[node name="Square184" parent="." unique_id=1565474748 instance=ExtResource("1_wtcfe")]
+position = Vector2(1500, 150)
+metadata/_scene_painted = true
+
+[node name="Square185" parent="." unique_id=1107520964 instance=ExtResource("1_wtcfe")]
+position = Vector2(1450, 150)
+metadata/_scene_painted = true
+
+[node name="Square186" parent="." unique_id=190444185 instance=ExtResource("1_wtcfe")]
+position = Vector2(1400, 150)
+metadata/_scene_painted = true
+
+[node name="Square187" parent="." unique_id=818540784 instance=ExtResource("1_wtcfe")]
+position = Vector2(1350, 150)
+metadata/_scene_painted = true
+
+[node name="Square188" parent="." unique_id=1761126845 instance=ExtResource("1_wtcfe")]
+position = Vector2(1300, 150)
+metadata/_scene_painted = true
+
+[node name="Square189" parent="." unique_id=252857067 instance=ExtResource("1_wtcfe")]
+position = Vector2(1250, 150)
+metadata/_scene_painted = true
+
+[node name="Square190" parent="." unique_id=1399619449 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 1000)
+metadata/_scene_painted = true
+
+[node name="Square191" parent="." unique_id=879482981 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 1050)
+metadata/_scene_painted = true
+
+[node name="Square192" parent="." unique_id=1061284080 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 1100)
+metadata/_scene_painted = true
+
+[node name="Square193" parent="." unique_id=528573395 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 850)
+metadata/_scene_painted = true
+
+[node name="Square194" parent="." unique_id=1361800513 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 800)
+metadata/_scene_painted = true
+
+[node name="Square195" parent="." unique_id=493732659 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 750)
+metadata/_scene_painted = true
+
+[node name="Square196" parent="." unique_id=1017578147 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 700)
+metadata/_scene_painted = true
+
+[node name="Square197" parent="." unique_id=1251653774 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 650)
+metadata/_scene_painted = true
+
+[node name="Square198" parent="." unique_id=1451247043 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 600)
+metadata/_scene_painted = true
+
+[node name="Square199" parent="." unique_id=522743525 instance=ExtResource("1_wtcfe")]
+position = Vector2(900, 600)
+metadata/_scene_painted = true
+
+[node name="Square200" parent="." unique_id=630854318 instance=ExtResource("1_wtcfe")]
+position = Vector2(950, 600)
+metadata/_scene_painted = true
+
+[node name="Square201" parent="." unique_id=1496434747 instance=ExtResource("1_wtcfe")]
+position = Vector2(1000, 600)
+metadata/_scene_painted = true
+
+[node name="Square202" parent="." unique_id=2128814336 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 600)
+metadata/_scene_painted = true
+
+[node name="Square203" parent="." unique_id=1333063703 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 600)
+metadata/_scene_painted = true
+
+[node name="Square204" parent="." unique_id=442039584 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 600)
+metadata/_scene_painted = true
+
+[node name="Square205" parent="." unique_id=1024569548 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 600)
+metadata/_scene_painted = true
+
+[node name="Square206" parent="." unique_id=2119683095 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 600)
+metadata/_scene_painted = true
+
+[node name="Square207" parent="." unique_id=433005028 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 600)
+metadata/_scene_painted = true
+
+[node name="Square208" parent="." unique_id=1645922349 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 650)
+metadata/_scene_painted = true
+
+[node name="Square209" parent="." unique_id=1548906977 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 700)
+metadata/_scene_painted = true
+
+[node name="Square210" parent="." unique_id=614609748 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 750)
+metadata/_scene_painted = true
+
+[node name="Square211" parent="." unique_id=150234073 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 550)
+metadata/_scene_painted = true
+
+[node name="Square212" parent="." unique_id=662270126 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 500)
+metadata/_scene_painted = true
+
+[node name="Square213" parent="." unique_id=2013414908 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 450)
+metadata/_scene_painted = true
+
+[node name="Square214" parent="." unique_id=250169048 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 400)
+metadata/_scene_painted = true
+
+[node name="Square215" parent="." unique_id=1781219827 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 350)
+metadata/_scene_painted = true
+
+[node name="Square216" parent="." unique_id=460029224 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 300)
+metadata/_scene_painted = true
+
+[node name="Square217" parent="." unique_id=663501979 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 250)
+metadata/_scene_painted = true
+
+[node name="Square218" parent="." unique_id=1145428178 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 200)
+metadata/_scene_painted = true
+
+[node name="Square219" parent="." unique_id=1191976281 instance=ExtResource("1_wtcfe")]
+position = Vector2(750, 150)
+metadata/_scene_painted = true
+
+[node name="Square220" parent="." unique_id=1655769799 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 200)
+metadata/_scene_painted = true
+
+[node name="Square221" parent="." unique_id=1694403935 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 200)
+metadata/_scene_painted = true
+
+[node name="Square222" parent="." unique_id=1939043321 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 200)
+metadata/_scene_painted = true
+
+[node name="Square223" parent="." unique_id=1684794535 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 200)
+metadata/_scene_painted = true
+
+[node name="Square224" parent="." unique_id=1313633001 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 200)
+metadata/_scene_painted = true
+
+[node name="Square225" parent="." unique_id=1490410204 instance=ExtResource("1_wtcfe")]
+position = Vector2(900, 200)
+metadata/_scene_painted = true
+
+[node name="Square226" parent="." unique_id=1422005568 instance=ExtResource("1_wtcfe")]
+position = Vector2(950, 200)
+metadata/_scene_painted = true
+
+[node name="Square227" parent="." unique_id=994256109 instance=ExtResource("1_wtcfe")]
+position = Vector2(1000, 200)
+metadata/_scene_painted = true
+
+[node name="Square228" parent="." unique_id=1918386173 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 200)
+metadata/_scene_painted = true
+
+[node name="Square229" parent="." unique_id=1648983124 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 200)
+metadata/_scene_painted = true
+
+[node name="Square230" parent="." unique_id=2128524569 instance=ExtResource("1_wtcfe")]
+position = Vector2(1150, 200)
+metadata/_scene_painted = true
+
+[node name="Square231" parent="." unique_id=1494545201 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 300)
+metadata/_scene_painted = true
+
+[node name="Square232" parent="." unique_id=215497799 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 350)
+metadata/_scene_painted = true
+
+[node name="Square233" parent="." unique_id=573109377 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 400)
+metadata/_scene_painted = true
+
+[node name="Square234" parent="." unique_id=1744354942 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 450)
+metadata/_scene_painted = true
+
+[node name="Square235" parent="." unique_id=2099862801 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 500)
+metadata/_scene_painted = true
+
+[node name="Square236" parent="." unique_id=730314263 instance=ExtResource("1_wtcfe")]
+position = Vector2(1050, 550)
+metadata/_scene_painted = true
+
+[node name="Square237" parent="." unique_id=1873750261 instance=ExtResource("1_wtcfe")]
+position = Vector2(800, 400)
+metadata/_scene_painted = true
+
+[node name="Square238" parent="." unique_id=1521240854 instance=ExtResource("1_wtcfe")]
+position = Vector2(850, 400)
+metadata/_scene_painted = true
+
+[node name="Square239" parent="." unique_id=1174409970 instance=ExtResource("1_wtcfe")]
+position = Vector2(700, 400)
+metadata/_scene_painted = true
+
+[node name="Square240" parent="." unique_id=619304125 instance=ExtResource("1_wtcfe")]
+position = Vector2(650, 400)
+metadata/_scene_painted = true
+
+[node name="Square241" parent="." unique_id=1057481512 instance=ExtResource("1_wtcfe")]
+position = Vector2(600, 400)
+metadata/_scene_painted = true
+
+[node name="Square242" parent="." unique_id=1036234997 instance=ExtResource("1_wtcfe")]
+position = Vector2(550, 400)
+metadata/_scene_painted = true
+
+[node name="Square243" parent="." unique_id=1137523225 instance=ExtResource("1_wtcfe")]
+position = Vector2(500, 400)
+metadata/_scene_painted = true
+
+[node name="Square244" parent="." unique_id=221724256 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 400)
+metadata/_scene_painted = true
+
+[node name="Square245" parent="." unique_id=241296462 instance=ExtResource("1_wtcfe")]
+position = Vector2(400, 400)
+metadata/_scene_painted = true
+
+[node name="Square246" parent="." unique_id=1438754088 instance=ExtResource("1_wtcfe")]
+position = Vector2(350, 400)
+metadata/_scene_painted = true
+
+[node name="Square247" parent="." unique_id=1559090463 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 400)
+metadata/_scene_painted = true
+
+[node name="Square248" parent="." unique_id=1452911375 instance=ExtResource("1_wtcfe")]
+position = Vector2(250, 400)
+metadata/_scene_painted = true
+
+[node name="Square249" parent="." unique_id=1992204280 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 650)
+metadata/_scene_painted = true
+
+[node name="Square250" parent="." unique_id=1038785958 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 600)
+metadata/_scene_painted = true
+
+[node name="Square251" parent="." unique_id=1644608899 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 550)
+metadata/_scene_painted = true
+
+[node name="Square252" parent="." unique_id=1129548619 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 500)
+metadata/_scene_painted = true
+
+[node name="Square253" parent="." unique_id=1736068704 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 450)
+metadata/_scene_painted = true
+
+[node name="Square254" parent="." unique_id=307319385 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 350)
+metadata/_scene_painted = true
+
+[node name="Square255" parent="." unique_id=342930423 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 300)
+metadata/_scene_painted = true
+
+[node name="Square256" parent="." unique_id=505232866 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 250)
+metadata/_scene_painted = true
+
+[node name="Square257" parent="." unique_id=454596099 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 200)
+metadata/_scene_painted = true
+
+[node name="Square258" parent="." unique_id=1594753281 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 150)
+metadata/_scene_painted = true
+
+[node name="Square259" parent="." unique_id=359713099 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 100)
+metadata/_scene_painted = true
+
+[node name="Square260" parent="." unique_id=1168723775 instance=ExtResource("1_wtcfe")]
+position = Vector2(300, 50)
+metadata/_scene_painted = true
+
+[node name="Square261" parent="." unique_id=1058414482 instance=ExtResource("1_wtcfe")]
+position = Vector2(350, 550)
+metadata/_scene_painted = true
+
+[node name="Square262" parent="." unique_id=1102384723 instance=ExtResource("1_wtcfe")]
+position = Vector2(400, 550)
+metadata/_scene_painted = true
+
+[node name="Square263" parent="." unique_id=1537238848 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 550)
+metadata/_scene_painted = true
+
+[node name="Square264" parent="." unique_id=803021385 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 900)
+metadata/_scene_painted = true
+
+[node name="Square265" parent="." unique_id=759343432 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 850)
+metadata/_scene_painted = true
+
+[node name="Square266" parent="." unique_id=1454496223 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 800)
+metadata/_scene_painted = true
+
+[node name="Square267" parent="." unique_id=256852982 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 750)
+metadata/_scene_painted = true
+
+[node name="Square268" parent="." unique_id=382774228 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 700)
+metadata/_scene_painted = true
+
+[node name="Square269" parent="." unique_id=1925521746 instance=ExtResource("1_wtcfe")]
+position = Vector2(450, 650)
+metadata/_scene_painted = true
+
+[node name="Square270" parent="." unique_id=1506745186 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 1300)
+metadata/_scene_painted = true
+
+[node name="Square271" parent="." unique_id=849100327 instance=ExtResource("1_wtcfe")]
+position = Vector2(1100, 1400)
+metadata/_scene_painted = true
+
+[node name="Square272" parent="." unique_id=1399787781 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 100)
+metadata/_scene_painted = true
+
+[node name="Square273" parent="." unique_id=1172550992 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 200)
+metadata/_scene_painted = true
+
+[node name="Square274" parent="." unique_id=2129148395 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 250)
+metadata/_scene_painted = true
+
+[node name="Square275" parent="." unique_id=1143443243 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 300)
+metadata/_scene_painted = true
+
+[node name="Square276" parent="." unique_id=728557221 instance=ExtResource("1_wtcfe")]
+position = Vector2(1550, 350)
+metadata/_scene_painted = true
